@@ -17,6 +17,7 @@ instance_dock/preview_resolution=Vector2i(64, 64)
 
 warnings/check_invalid_track_paths=false
 warnings/check_angle_interpolation_type_conflicting=false
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
@@ -25,11 +26,11 @@ config/tags=PackedStringArray("die")
 run/main_scene="uid://dvbp0nouhoin8"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="SuperMarioWorldRemastered"
-config/features=PackedStringArray("4.4")
+config/features=PackedStringArray("4.7")
 boot_splash/show_image=false
-boot_splash/image="res://Assets/Sprites/UI/Splash.png"
-boot_splash/fullsize=false
+boot_splash/stretch_mode=0
 boot_splash/use_filter=false
+boot_splash/image="res://Assets/Sprites/UI/Splash.png"
 config/icon="res://icon.png"
 
 [autoload]
